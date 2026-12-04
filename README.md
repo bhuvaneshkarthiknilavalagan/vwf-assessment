@@ -2,6 +2,8 @@
 
 structural assessment of the von willebrand factor c4 rgd loop as an antibody epitope.
 
+**interactive page:** [`docs/`](docs/) — the analysis as a live page, with a 3d viewer that superposes the nmr structure and the alphafold2 model. open `docs/index.html` locally, or browse to https://bhuvaneshkarthiknilavalagan.github.io/vwf-assessment/ once github pages is enabled for the `docs/` folder.
+
 ## question
 
 caplacizumab, the only approved anti-vwf antibody, binds the a1 domain — the site that tethers platelets under shear. blocking it works for thrombotic thrombocytopenic purpura but carries bleeding risk, which rules it out for oncology.
